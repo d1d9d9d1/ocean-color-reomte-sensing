@@ -1,0 +1,109 @@
+{
+  "file": "Rayleigh_Spectral.dat",
+  "path": "out/quick\\Rayleigh_Spectral.dat",
+  "sha256": "6a1c8393edd0ed37750e9d7e316bb61c87cd69bb9c7fa53e1e822b6217491d3a",
+  "created_utc": "2026-12-18T04:55:40Z",
+  "provenance": {
+    "route": "B (rebuild from vector radiative transfer)",
+    "original_he2006_source_available": false,
+    "solver": "vector SOS plane-parallel Rayleigh RT with depolarization (vector_rt.py)",
+    "depolarization_factor": 0.028255,
+    "n_mu_quadrature": 32,
+    "n_scattering_orders": 10,
+    "tau_rayleigh_formula": "Bodhaine et al. (1999): tau=0.008569*lam^-4*(1+0.0113*lam^-2+0.00013*lam^-4), lam in um, *P/1013.25"
+  },
+  "dimensions": {
+    "wavelength": {
+      "size": 22,
+      "min": 400.0,
+      "max": 2500.0,
+      "step": 10.0,
+      "unit": "nm"
+    },
+    "tau": {
+      "size": 9,
+      "min": 0.0002,
+      "max": 0.5325,
+      "nodes": [
+        0.0002,
+        0.0014142135623730952,
+        0.01,
+        0.0825,
+        0.1725,
+        0.2625,
+        0.3525,
+        0.4425,
+        0.5325
+      ]
+    },
+    "stokes": [
+      "I",
+      "Q",
+      "U"
+    ],
+    "fourier": [
+      "c0",
+      "c1",
+      "c2"
+    ],
+    "solz": {
+      "size": 10,
+      "min": 0.0,
+      "max": 81.0,
+      "step": 3.0,
+      "unit": "degree"
+    },
+    "senz": {
+      "size": 15,
+      "min": 0.0,
+      "max": 84.0,
+      "step": 2.0,
+      "unit": "degree"
+    }
+  },
+  "variables": {
+    "kernel": {
+      "dims": [
+        "tau",
+        "stokes",
+        "fourier",
+        "solz",
+        "senz"
+      ],
+      "dtype": "float32",
+      "description": "normalized Stokes coefficient Fourier components vs tau"
+    },
+    "mono_coef": {
+      "dims": [
+        "wavelength",
+        "stokes",
+        "fourier",
+        "solz",
+        "senz"
+      ],
+      "dtype": "float32",
+      "description": "explicit wavelength table: kernel evaluated at tau_r(wavelength)"
+    },
+    "tau_r": {
+      "dims": [
+        "wavelength"
+      ],
+      "description": "Rayleigh tau at 1013.25 hPa"
+    }
+  },
+  "conventions": {
+    "stokes": "I, Q, U in local meridian plane (Q=I_par-I_perp, par along e_theta); V=0",
+    "fourier": "I(phi)=c0+c1*cos(phi)+c2*cos(2phi); Q same; U(phi)=c1*sin(phi)+c2*sin(2phi)",
+    "phi": "relative azimuth between sun and view; sun at phi=0",
+    "scattering_angle": "cos(Theta)=-cos(ts)*cos(tv)+sin(ts)*sin(tv)*cos(phi)",
+    "normalization": "coef = I/F0; Lr = F0*coef",
+    "pressure": "tau_r(lam,P)=tau_r(lam,1013.25)*P/1013.25; interpolate kernel in tau",
+    "interpolation": "trilinear in (tau, solz, senz); linear extrapolation in tau and solz; clamp senz to [0,88]",
+    "surface": "black surface (Rayleigh only)"
+  },
+  "notes": [
+    "No sensor band integration is baked in: the LUT is spectrally continuous and sensor-agnostic.",
+    "Band integration must use the real sensor RSR and solar F0 (see sensors.py / spectral_lut.py).",
+    "Legacy Rayleigh.dat is monochromatic (OLI B3-like, tau axis only); this LUT adds explicit wavelength and covers tau down to 2e-4 for SWIR bands."
+  ]
+}

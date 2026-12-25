@@ -1,0 +1,43 @@
+[kernel] tau[1/36]=0.00020 elapsed=2.8s
+[kernel] tau[2/36]=0.00033 elapsed=5.6s
+[kernel] tau[3/36]=0.00053 elapsed=8.2s
+[kernel] tau[4/36]=0.00087 elapsed=11.0s
+[kernel] tau[5/36]=0.00141 elapsed=13.8s
+[kernel] tau[6/36]=0.00231 elapsed=16.3s
+[kernel] tau[7/36]=0.00376 elapsed=18.9s
+[kernel] tau[8/36]=0.00613 elapsed=21.7s
+[kernel] tau[9/36]=0.01000 elapsed=25.0s
+[kernel] tau[10/36]=0.01500 elapsed=28.2s
+[kernel] tau[11/36]=0.03750 elapsed=31.5s
+[kernel] tau[12/36]=0.06000 elapsed=34.7s
+[kernel] tau[13/36]=0.08250 elapsed=38.7s
+[kernel] tau[14/36]=0.10500 elapsed=43.2s
+[kernel] tau[15/36]=0.12750 elapsed=47.7s
+[kernel] tau[16/36]=0.15000 elapsed=53.4s
+[kernel] tau[17/36]=0.17250 elapsed=59.0s
+[kernel] tau[18/36]=0.19500 elapsed=64.6s
+[kernel] tau[19/36]=0.21750 elapsed=70.2s
+[kernel] tau[20/36]=0.24000 elapsed=76.9s
+[kernel] tau[21/36]=0.26250 elapsed=83.7s
+[kernel] tau[22/36]=0.28500 elapsed=91.0s
+[kernel] tau[23/36]=0.30750 elapsed=99.0s
+[kernel] tau[24/36]=0.33000 elapsed=106.3s
+[kernel] tau[25/36]=0.35250 elapsed=114.5s
+[kernel] tau[26/36]=0.37500 elapsed=122.8s
+[kernel] tau[27/36]=0.39750 elapsed=131.8s
+[kernel] tau[28/36]=0.42000 elapsed=141.0s
+[kernel] tau[29/36]=0.44250 elapsed=151.4s
+[kernel] tau[30/36]=0.46500 elapsed=162.0s
+[kernel] tau[31/36]=0.48750 elapsed=173.0s
+[kernel] tau[32/36]=0.51000 elapsed=185.1s
+[kernel] tau[33/36]=0.53250 elapsed=197.6s
+[kernel] tau[34/36]=0.55500 elapsed=209.4s
+[kernel] tau[35/36]=0.57750 elapsed=221.7s
+[kernel] tau[36/36]=0.60000 elapsed=234.7s
+F:\Pythonpro\sentinel_lrc\multisensor_rayleigh\generate_rayleigh_spectral_lut.py:189: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  g.created_utc = _dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+F:\Pythonpro\sentinel_lrc\multisensor_rayleigh\generate_rayleigh_spectral_lut.py:205: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "created_utc": _dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
+written: .\Rayleigh_Spectral.dat 7249353 bytes
+sha256: 13c3a54243d1678d4749cecf55f8d3710dcba16276cab4a47b21fcecd9585f47
+info: .\Rayleigh_Spectral_info.json

@@ -1,0 +1,168 @@
+{
+  "lut_file": "F:\\Pythonpro\\sentinel_lrc\\multisensor_rayleigh\\Rayleigh_Spectral.dat",
+  "lut_sha256": "13c3a54243d1678d4749cecf55f8d3710dcba16276cab4a47b21fcecd9585f47",
+  "grid": {
+    "wavelength_nm": [
+      400.0,
+      2500.0,
+      211
+    ],
+    "tau": [
+      0.00019999999494757503,
+      0.6000000238418579,
+      36
+    ],
+    "solz": [
+      0.0,
+      87.0,
+      30
+    ],
+    "senz": [
+      0.0,
+      88.0,
+      45
+    ]
+  },
+  "test_single_scattering": {
+    "n": 36,
+    "mean_rel_bias": -0.006165670090549876,
+    "rms_rel_error": 0.009072904936552233,
+    "max_abs_rel_error": 0.03266229934675533
+  },
+  "test_physical_constraints": {
+    "n_samples": 2000,
+    "n_violations": 0,
+    "min_I": 1.2194947730933895e-05,
+    "max_polarization_degree": 0.9446724713817066,
+    "U_c0_all_zero": true
+  },
+  "test_convergence": [
+    {
+      "tau": 0.01,
+      "theta_s": 30.0,
+      "theta_v": 20.0,
+      "phi": 90.0,
+      "I_lut": 0.0010414366200958512,
+      "I_ref": 0.0010420151961863745,
+      "rel_diff": -0.0005552472676414646
+    },
+    {
+      "tau": 0.1,
+      "theta_s": 45.0,
+      "theta_v": 46.86,
+      "phi": 60.0,
+      "I_lut": 0.009590566256404186,
+      "I_ref": 0.009631229323049459,
+      "rel_diff": -0.0042220017072958265
+    },
+    {
+      "tau": 0.4,
+      "theta_s": 60.0,
+      "theta_v": 61.74,
+      "phi": 30.0,
+      "I_lut": 0.05345421778093322,
+      "I_ref": 0.05364459447037649,
+      "rel_diff": -0.0035488513115408448
+    }
+  ],
+  "test_pressure": [
+    {
+      "sensor": "OLI_L8",
+      "band": "B3",
+      "pressure_ratio": 0.8,
+      "Lr_ratio": 0.808224462597262,
+      "rel_diff_vs_linear": 0.010280578246577354
+    },
+    {
+      "sensor": "TM",
+      "band": "B2",
+      "pressure_ratio": 0.8,
+      "Lr_ratio": 0.8079062817010465,
+      "rel_diff_vs_linear": 0.009882852126308128
+    },
+    {
+      "sensor": "MSI_S2A",
+      "band": "B1",
+      "pressure_ratio": 0.8,
+      "Lr_ratio": 0.8209137246617555,
+      "rel_diff_vs_linear": 0.02614215582719437
+    }
+  ],
+  "test_spectral": {
+    "values": [
+      {
+        "wavelength_nm": 443.0,
+        "tau_r": 0.23605453011744285,
+        "Lr_I": 42.36712411329353
+      },
+      {
+        "wavelength_nm": 560.0,
+        "tau_r": 0.09038689268063371,
+        "Lr_I": 15.901468204565486
+      },
+      {
+        "wavelength_nm": 665.0,
+        "tau_r": 0.044965861129508726,
+        "Lr_I": 7.045552557505982
+      },
+      {
+        "wavelength_nm": 865.0,
+        "tau_r": 0.01554085494086631,
+        "Lr_I": 1.5483752622748157
+      },
+      {
+        "wavelength_nm": 1600.0,
+        "tau_r": 0.0013133230712730436,
+        "Lr_I": 0.03508806114725442
+      },
+      {
+        "wavelength_nm": 2200.0,
+        "tau_r": 0.00036665245244069794,
+        "Lr_I": 0.0032937326668750332
+      }
+    ],
+    "monotonic_decreasing": true
+  },
+  "test_rsr_integration": [
+    {
+      "sensor": "OLI_L8",
+      "band": "B3",
+      "lambda_eff_nm": 561.3322588969783,
+      "Lr_rsr": 16.40179527552685,
+      "Lr_mono_eff": 16.230583424505546,
+      "rel_diff": -0.01043860432014842
+    },
+    {
+      "sensor": "OLI_L8",
+      "band": "B1",
+      "lambda_eff_nm": 442.9821193622125,
+      "Lr_rsr": 41.04153072126685,
+      "Lr_mono_eff": 41.10449924017791,
+      "rel_diff": 0.0015342634108534135
+    },
+    {
+      "sensor": "TM",
+      "band": "B4",
+      "lambda_eff_nm": 839.33119816364,
+      "Lr_rsr": 1.9394902737136823,
+      "Lr_mono_eff": 1.8672534319762604,
+      "rel_diff": -0.037245271459446325
+    },
+    {
+      "sensor": "MSI_S2A",
+      "band": "B8A",
+      "lambda_eff_nm": 864.7105640284531,
+      "Lr_rsr": 1.5435396106716115,
+      "Lr_mono_eff": 1.542810294805988,
+      "rel_diff": -0.0004724957238422154
+    },
+    {
+      "sensor": "L5_MSS",
+      "band": "B2",
+      "lambda_eff_nm": 649.5698324022345,
+      "Lr_rsr": 8.170330356921431,
+      "Lr_mono_eff": 7.943489446195059,
+      "rel_diff": -0.027763982705326633
+    }
+  ],
+  "test_legacy_comparison": 

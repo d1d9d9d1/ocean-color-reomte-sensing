@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<n1:Level-1C_User_Product xmlns:n1="https://sentinel.esa.int/xml">
+ <n1:General_Info><Product_Info>
+  <PRODUCT_START_TIME>2026-07-01T03:00:00.000Z</PRODUCT_START_TIME>
+  <PRODUCT_ID>S2A_MSIL1C_20260701T030000_N0500_R000_T50TMK_20260701T050000</PRODUCT_ID>
+ </Product_Info>
+ <Product_Image_Characteristics>
+  <QUANTIFICATION_VALUE>10000</QUANTIFICATION_VALUE>
+  <QUANTIFICATION_VALUE_OFFSET>1000</QUANTIFICATION_VALUE_OFFSET>
+ </Product_Image_Characteristics></n1:General_Info>
+ <n1:Geometric_Info>
+  <Mean_Sun_Angle><ZENITH_ANGLE>30.0</ZENITH_ANGLE><AZIMUTH_ANGLE>135.0</AZIMUTH_ANGLE></Mean_Sun_Angle>
+  <Mean_Viewing_Incidence_Angle_List>
+   <Mean_Viewing_Incidence_Angle><ZENITH_ANGLE>8.0</ZENITH_ANGLE><AZIMUTH_ANGLE>280.0</AZIMUTH_ANGLE></Mean_Viewing_Incidence_Angle>
+  </Mean_Viewing_Incidence_Angle_List>
+ </n1:Geometric_Info>
+</n1:Level-1C_User_Product>
